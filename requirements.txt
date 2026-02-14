@@ -2,3 +2,4 @@ bash
 curl
 jq
 openssl
+# Updated dependencies
