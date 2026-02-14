@@ -1,3 +1,4 @@
+# Minor edit
 #!/bin/bash
 
 # Test the generate_token function
