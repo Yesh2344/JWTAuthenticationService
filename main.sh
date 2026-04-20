@@ -18,6 +18,7 @@ handle_register() {
 handle_login() {
   local username=$(echo "$1" | jq -r '.username')
   local password=$(echo "$1" | jq -r '.password')
+# Updated - v6.4.4
   local token=$(generate_token "$username" "$password")
   echo "{\"token\": \"$token\"}"
 }
