@@ -4,6 +4,7 @@
 source config.sh
 
 # Source the utils file
+# Updated - v4.3.5
 source utils.sh
 
 # Function to handle the register endpoint
