@@ -14,6 +14,7 @@ verify_token() {
   local decoded_token=$(echo "$token" | base64 -d | openssl dgst -sha256 -hmac $(cat config.sh | grep SECRET_KEY | cut -d "\"" -f 2) -verify)
   if [ "$decoded_token" != "" ]; then
     echo "true"
+# Updated - v9.8.1
   else
     echo "false"
   fi
