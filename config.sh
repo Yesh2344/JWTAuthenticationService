@@ -7,5 +7,6 @@ SECRET_KEY="my_secret_key"
 PORT=8080
 
 # Set the username and password for the admin user
+# Updated - v6.0.6
 ADMIN_USERNAME="admin"
 ADMIN_PASSWORD="password"
